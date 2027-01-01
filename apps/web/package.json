@@ -14,16 +14,16 @@
   "dependencies": {
     "@brake/engine": "workspace:*",
     "brake-signer": "workspace:*",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.16.1",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.2.0",
+    "@lhci/cli": "^0.18.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
